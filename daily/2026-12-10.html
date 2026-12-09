@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>2026-12-10 · GitHub 技术早报</title>
+<meta name="description" content="每日 GitHub 新项目与正式版本更新，按日期浏览历史日报。">
+<link rel="stylesheet" href="../style.css?v=04bd9b83b0d3bda71d79e9c0f39bc7c1ebfeda55183eab73bf069db03459c1cc">
+</head>
+<body>
+<header class="masthead wrap"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>GitHub 技术早报</a><span class="masthead-note">THE DAILY / 技术观察</span></header>
+<main class="wrap"><div class="portal-trail"><a href="../editions/2026-12-10.html">← 当日总览</a><time datetime="2026-12-10">2026-12-10</time><a href="../index.html#history">历史日期 ↗</a></div><nav class="portal-nav" aria-label="当日阅读栏目"><a href="../daily/2026-12-10.html" aria-current="page">GitHub 技术</a><a href="../news/2026-12-10.html">新闻精选</a><a href="../hotspots/2026-12-10.html">热点速览</a><a href="../steam/2026-12-10.html">Steam 游戏</a><a href="../tutorials/2026-12-10.html">教程精选</a></nav><nav class="github-tabs" aria-label="GitHub 阅读方式"><a href="../daily/2026-12-10.html" aria-current="page">每日技术</a><a href="../github-weekly/2026-12-07.html">每周榜单</a></nav><article class="issue"><header class="issue-header"><div><div class="eyebrow accent">DAILY DIGEST / 每日技术简报</div><h1>GitHub 技术早报</h1></div><div class="issue-date"><time datetime="2026-12-10">2026-12-10</time><span>11 个项目 · 4 个分类</span></div></header><nav class="category-nav" aria-label="本期分类"><span>本期目录</span><a href="#category-1">AI<span class="count">04</span></a><a href="#category-2">Unity<span class="count">04</span></a><a href="#category-3">Spine<span class="count">01</span></a><a href="#category-4">Skill<span class="count">02</span></a></nav><p class="report-intro">实用新项目、版本与技术更新、Skill 动态。⭐ 为累计 star，不代表质量认证。</p>
+<section class="category-section" id="category-1"><div class="category-title"><h2>AI</h2><span>04 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">01</span></div><h3><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3" rel="noopener noreferrer">langchain-ai/langchain · langchain-core==1.9.3</a></h3>
+<p class="project-meta"><span class="sr-only">langchain-ai/langchain · </span><span class="project-kind">版本更新</span><span>12-10 03:30</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>构建LLM应用和智能体的框架，通过链式组合组件简化AI应用开发，支持模型互操作和数据增强。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>快速原型开发LLM应用、集成第三方模型与工具、构建RAG（检索增强生成）系统、开发自定义智能体工作流。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>langchain-core 1.9.3发布：增加finish-signal API、在流结束时抛出IncompleteStreamError、修复取消消息丢失和图像detail传递问题、支持单消息作为模型输入。</span></div>
+<div class="project-action"><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">02</span></div><h3><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" rel="noopener noreferrer">vllm-project/vllm · v0.35.0</a></h3>
+<p class="project-meta"><span class="sr-only">vllm-project/vllm · </span><span class="project-kind">版本更新</span><span>12-08 19:07</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>高性能LLM推理和部署库，提供极致吞吐量、连续批处理和多种量化支持。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>部署大语言模型（如Kimi K3.1、DeepSeek-V4.1）、支持多硬件（NVIDIA/AMD/Intel GPU/CPU/TPU）、模型量化（FP8/MXFP4/INT4等）。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>v0.35.0发布：支持Python 3.14/CUDA 13.2/ROCm 10.1；新增Kimi K3.1、Tencent HY4、Thinking Machines Inkling 2、Nemotron Shortcut等模型；优化GLM-5.3-Flash和Hopper SM90解码速度。</span></div>
+<div class="project-action"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">03</span></div><h3><a href="https://github.com/mingzi206-gh/GemBridge" rel="noopener noreferrer">mingzi206-gh/GemBridge</a></h3>
+<p class="project-meta"><span class="sr-only">mingzi206-gh/GemBridge · </span><span class="project-kind">新项目</span><span>12-06 18:15</span><span>⭐ 240</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>通过本地 MCP 服务器和异步任务网关，将 Gemini Web 和 Claude Web 等云 AI 客户端直接连接到本地代码库，支持 HTTPS 远程操作。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在本地开发环境中，使用云 AI 客户端通过 HTTPS 直接操作本地 Git 仓库、执行测试和代码修改，配合本地 MCP Hub 和控制中心管理权限与快照。</span></div>
+<div class="project-action"><a href="https://github.com/mingzi206-gh/GemBridge" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">04</span></div><h3><a href="https://github.com/kuraneko1/gemini-desktop-commander-mcp" rel="noopener noreferrer">kuraneko1/gemini-desktop-commander-mcp</a></h3>
+<p class="project-meta"><span class="sr-only">kuraneko1/gemini-desktop-commander-mcp · </span><span class="project-kind">新项目</span><span>12-05 08:51</span><span>⭐ 195</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>提供 OAuth 认证代理，将本地 Desktop Commander MCP 服务与 Google Gemini 的自定义应用连接，实现文件操作和终端执行。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在本地 PC 上通过 Tailscale 暴露服务，使用 Gemini 的自定义 MCP 账号一键授权并长期连接，进行文件管理和命令执行。</span></div>
+<div class="project-action"><a href="https://github.com/kuraneko1/gemini-desktop-commander-mcp" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-2"><div class="category-title"><h2>Unity</h2><span>04 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">05</span></div><h3><a href="https://github.com/Thyrsa-AI/thyrsa-gaming" rel="noopener noreferrer">Thyrsa-AI/thyrsa-gaming</a></h3>
+<p class="project-meta"><span class="sr-only">Thyrsa-AI/thyrsa-gaming · </span><span class="project-kind">新项目</span><span>12-09 12:55</span><span>⭐ 3</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>开源AI游戏开发后端，提供自我运行的项目大脑、AI原生日志和Unity构建循环，解决AI在游戏开发中记忆和验证能力不足的问题。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>独立开发者和小型工作室管理AI游戏开发流程、自动记录请求和修复、验证构建、确保持续迭代。</span></div>
+<div class="project-action"><a href="https://github.com/Thyrsa-AI/thyrsa-gaming" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">06</span></div><h3><a href="https://github.com/sayedmahmod/boathouse" rel="noopener noreferrer">sayedmahmod/boathouse</a></h3>
+<p class="project-meta"><span class="sr-only">sayedmahmod/boathouse · </span><span class="project-kind">新项目</span><span>12-05 20:28</span><span>⭐ 3</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>开源自托管Web UI，统一管理Unity Catalog OSS、Spark SQL和Delta Lake的数据工作流。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>浏览数据目录、编写和执行Spark SQL、运行Python笔记本、创建仪表盘和任务、追踪数据血缘。</span></div>
+<div class="project-action"><a href="https://github.com/sayedmahmod/boathouse" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">07</span></div><h3><a href="https://github.com/akeit0/unity-wry" rel="noopener noreferrer">akeit0/unity-wry</a></h3>
+<p class="project-meta"><span class="sr-only">akeit0/unity-wry · </span><span class="project-kind">新项目</span><span>12-03 13:30</span><span>⭐ 3</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>在 Unity 6.3+ 中嵌入 WebView2 和 WKWebView，允许在编辑器或独立运行时通过 HTML 页面与 C# 进行双向消息交互。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在 Unity 中开发带有 Web UI 的场景叠加层、编辑器工具或独立播放器的纹理展示，实现页面与 Unity 的数据交换和交互。</span></div>
+<div class="project-action"><a href="https://github.com/akeit0/unity-wry" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">08</span></div><h3><a href="https://github.com/Garume/MeatMotion" rel="noopener noreferrer">Garume/MeatMotion</a></h3>
+<p class="project-meta"><span class="sr-only">Garume/MeatMotion · </span><span class="project-kind">新项目</span><span>12-05 17:57</span><span>⭐ 163</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为 Unity 6.3+ 提供高性能、可跳转的补间动画库，兼容 LitMotion API，支持序列和单次补间动画。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在 Unity 项目中实现复杂的 UI 动画序列，通过单个句柄控制整个时间轴的播放、跳转和预览，优化性能。</span></div>
+<div class="project-action"><a href="https://github.com/Garume/MeatMotion" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-3"><div class="category-title"><h2>Spine</h2><span>01 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Spine</span><span class="project-number">09</span></div><h3><a href="https://github.com/xhdwl9-blip/spineviewer-mac" rel="noopener noreferrer">xhdwl9-blip/spineviewer-mac</a></h3>
+<p class="project-meta"><span class="sr-only">xhdwl9-blip/spineviewer-mac · </span><span class="project-kind">新项目</span><span>12-09 18:28</span><span>⭐ 1</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>Apple Silicon macOS平台的Spine动画和特效预览工具，用于本地浏览和管理Spine素材。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>预览Spine 3.2/3.4-3.8/4.0-4.3的JSON/SKEL/骨骼数据文件、批量扫描和搜索模型、导出透明PNG截图。</span></div>
+<div class="project-action"><a href="https://github.com/xhdwl9-blip/spineviewer-mac" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-4"><div class="category-title"><h2>Skill</h2><span>02 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">10</span></div><h3><a href="https://github.com/Unity-Technologies/skills/blob/47e4261e2476dd0302679ad823042b1bc550879e/skills/transform-cli/SKILL.md" rel="noopener noreferrer">Unity-Technologies/skills · transform-cli</a></h3>
+<p class="project-meta"><span class="sr-only">Unity-Technologies/skills · </span><span class="project-kind">Skill 动态</span><span>12-02 07:36</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>通过Transform CLI在Unity编辑器外驱动Asset Transformer SDK（Pixyz），实现3D文件转换、优化和渲染。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>批量转换STEP到GLB、优化模型、导出CAD文件、运行pxz脚本、测试SDK构建。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>发布7个官方Unity技能（create-ui, light-scene, new-unity-project等）。</span></div>
+<div class="project-action"><a href="https://github.com/Unity-Technologies/skills/blob/47e4261e2476dd0302679ad823042b1bc550879e/skills/transform-cli/SKILL.md" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">11</span></div><h3><a href="https://github.com/openai/plugins/blob/535d6314a63d393be38c2c2f5d7dc1e642486cfd/plugins/daybreak-red-team/skills/csr-hosted-assessment/SKILL.md" rel="noopener noreferrer">openai/plugins · csr-hosted-assessment</a></h3>
+<p class="project-meta"><span class="sr-only">openai/plugins · </span><span class="project-kind">Skill 动态</span><span>12-10 01:49</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>帮助用户使用 Codex 的 Daybreak Red Team 工具在托管环境中执行红队评估，支持从应用源码准备、验证上传到结果监控与下载。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>当用户拥有 Red 工具并请求运行、恢复或跟进红队评估时使用。需先获取目标范围授权，准备源码并使用 cookie 分类指导，通过 Codex CLI 或平台 API 登录。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>技能变更：将 Daybreak Red Team 添加到 API-key 目录。</span></div>
+<div class="project-action"><a href="https://github.com/openai/plugins/blob/535d6314a63d393be38c2c2f5d7dc1e642486cfd/plugins/daybreak-red-team/skills/csr-hosted-assessment/SKILL.md" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<blockquote><p>数据提示：Skill：1 个候选用途资料无法核实，已跳过</p></blockquote>
+<p class="report-note">来源：GitHub。点击标题查看项目原文。<br>
+中文摘要依据项目说明和发布记录整理。</p>
+<p class="report-note"><a href="../index.html">查看历史日报</a></p>
+</section></article><nav class="date-nav" aria-label="日报日期导航"><a href="2026-12-09.html">← 上一期<time datetime="2026-12-09">2026-12-09</time></a><a href="../index.html">全部日报</a></nav><aside class="module-sources" aria-label="信息来源">项目信息来源：<a href="https://github.com/" rel="noopener noreferrer">GitHub</a>；中文说明为基于项目资料的自动整理，请以原文为准。</aside></main>
+<footer class="wrap">GitHub 技术早报<span>新项目与正式版本更新 · 按日归档</span></footer>
+</body>
+</html>
