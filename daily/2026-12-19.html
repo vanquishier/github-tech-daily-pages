@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>2026-12-19 · GitHub 技术早报</title>
+<meta name="description" content="每日 GitHub 新项目与正式版本更新，按日期浏览历史日报。">
+<link rel="stylesheet" href="../style.css?v=e1519935fe6d78a077cb1917e80841d33283de4de3a2561fae6e4f9b3309ac95">
+</head>
+<body>
+<header class="masthead wrap"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>GitHub 技术早报</a><a class="masthead-note" href="../index.html">每日资讯首页 ↗</a></header>
+<main class="wrap"><div class="portal-trail"><a href="../editions/2026-12-19.html">← 当日总览</a><time datetime="2026-12-19">2026-12-19</time><a href="../index.html#history">历史日期 ↗</a></div><nav class="portal-nav" aria-label="当日阅读栏目"><a href="../daily/2026-12-19.html" aria-current="page">GitHub 技术</a><a href="../ai-news/2026-12-19.html">AI 消息</a><a href="../news/2026-12-19.html">新闻精选</a><a href="../hotspots/2026-12-19.html">热点速览</a><a href="../steam/2026-12-19.html">Steam 游戏</a><a href="../tutorials/2026-12-19.html">教程精选</a></nav><nav class="github-tabs" aria-label="GitHub 阅读方式"><a href="../daily/2026-12-19.html" aria-current="page">每日技术</a><a href="../github-weekly/2026-12-14.html">每周榜单</a></nav><article class="issue"><header class="issue-header"><div><div class="eyebrow accent">DAILY DIGEST / 每日技术简报</div><h1>GitHub 技术早报</h1></div><div class="issue-date"><time datetime="2026-12-19">2026-12-19</time><span>10 个项目 · 4 个分类</span></div></header><nav class="category-nav" aria-label="本期分类"><span>本期目录</span><a href="#category-1">AI<span class="count">04</span></a><a href="#category-2">Unity<span class="count">02</span></a><a href="#category-3">Spine<span class="count">02</span></a><a href="#category-4">Skill<span class="count">02</span></a></nav><p class="report-intro">实用新项目、版本与技术更新、Skill 动态。⭐ 为累计 star，不代表质量认证。</p>
+<section class="category-section" id="category-1"><div class="category-title"><h2>AI</h2><span>04 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">01</span></div><h3><a href="https://github.com/ftooling/fcode" rel="noopener noreferrer">ftooling/fcode</a></h3>
+<p class="project-meta"><span class="sr-only">ftooling/fcode · </span><span class="project-kind">新项目</span><span>12-18 04:32</span><span>⭐ 176</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>提供原生 Rust 编码代理工具，包含 CLI、Ratatui 终端界面和 Tauri 桌面应用，通过单一 SQLite 事件源引擎协调多个 MCP/ACP 服务及多智能体协作，解决传统 Python/Node 环境启动慢、状态同步难的问题。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在 Windows/Linux/macOS 环境下启动轻量级代码生成任务，通过内置 /swarm 协调器管理多代理协作，连接 Ollama、OpenAI 等 330+ 提供商，支持数字孪生开发或复杂工程场景的自动化代码编写与调试。</span></div>
+<div class="project-action"><a href="https://github.com/ftooling/fcode" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">02</span></div><h3><a href="https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0" rel="noopener noreferrer">microsoft/agent-framework · python-1.29.0</a></h3>
+<p class="project-meta"><span class="sr-only">microsoft/agent-framework · </span><span class="project-kind">版本更新</span><span>12-18 23:29</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>Microsoft Agent Framework (MAF) 是一个开源多语言框架，用于在 .NET 和 Python 中构建生产级 AI 智能体和多智能体工作流。它提供了统一的编排、持久化、可观测性和治理能力，支持从原型到云部署的全流程。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>适用于需要构建生产环境 AI 智能体系统的团队，特别是涉及多智能体协作、复杂工作流编排、人工介入控制（Human-in-the-loop）以及跨云部署的场景。需要支持多种 LLM 提供商（如 Azure OpenAI、OpenAI）的企业级应用。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>本次发布新增了 AgentLoopMiddleware 的令牌、成本和时间预算设置功能，支持通过循环信号引导自主运行并控制停止时机。同时增强了遥测数据，包含 MCP 服务器身份信息。修复了流式文本与推理摘要分离的 bug，并要求 Claude Agent SDK 0.2.158 或更高版本。</span></div>
+<div class="project-action"><a href="https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">03</span></div><h3><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2" rel="noopener noreferrer">langchain-ai/langchain · langchain-fireworks==1.8.2</a></h3>
+<p class="project-meta"><span class="sr-only">langchain-ai/langchain · </span><span class="project-kind">版本更新</span><span>12-18 22:50</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>LangChain 是一个用于构建代理和 LLM 驱动应用的框架，通过连接模型、工具和向量存储等组件简化 AI 应用开发。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>开发者使用 LangChain 快速构建基于 LLM 的对话机器人、问答系统或复杂代理应用，无需从头实现底层集成。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>更新了模型配置，移除 models.dev 上的模型配置，修复 Fireworks 模型的身份头发送问题。</span></div>
+<div class="project-action"><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">04</span></div><h3><a href="https://github.com/web-casa/divemakeup" rel="noopener noreferrer">web-casa/divemakeup</a></h3>
+<p class="project-meta"><span class="sr-only">web-casa/divemakeup · </span><span class="project-kind">新项目</span><span>12-17 12:27</span><span>⭐ 739</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>Dive Makeup 是跨平台的开源 Skydive 替代品，提供实时语音指导、屏幕标注和可控制 AI Computer Use 功能。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>需要跨平台（Windows/Linux/macOS）实现类似 Skydive 的屏幕操作指导或 AI 辅助自动化，支持 BYOK 和 MCP 协议的场景。</span></div>
+<div class="project-action"><a href="https://github.com/web-casa/divemakeup" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-2"><div class="category-title"><h2>Unity</h2><span>02 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">05</span></div><h3><a href="https://github.com/kofij91/unity-industrial-collection" rel="noopener noreferrer">kofij91/unity-industrial-collection</a></h3>
+<p class="project-meta"><span class="sr-only">kofij91/unity-industrial-collection · </span><span class="project-kind">新项目</span><span>12-16 07:13</span><span>⭐ 260</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为 Windows 工厂与设备团队提供实时 3D 引擎与数字孪生工作流，集成 IoT 数据连接，支持设备监控与工厂可视化。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在 Windows 10/11 平台上构建工厂数字孪生系统，通过 OPC UA 和 Modbus 协议集成设备数据，利用 Python 绑定进行计算，生成状态报警面板与实时监控画面。</span></div>
+<div class="project-action"><a href="https://github.com/kofij91/unity-industrial-collection" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">06</span></div><h3><a href="https://github.com/yqsas/unity-focus-texture" rel="noopener noreferrer">yqsas/unity-focus-texture</a></h3>
+<p class="project-meta"><span class="sr-only">yqsas/unity-focus-texture · </span><span class="project-kind">新项目</span><span>12-17 21:37</span><span>⭐ 5</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>Unity 编辑器工具，通过非均匀采样技术降低背景纹理内存占用。在保留重要区域细节的同时，对边缘区域降低采样密度，导出符合原比例的 Sprite。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>适用于 2D 游戏背景设计，特别是拥有柔和边缘的绘画背景、肖像或装饰面板。可显著减少 ASTC 压缩后的纹理包体积（示例显示减少约 50%），无需编写运行时代码或自定义着色器。</span></div>
+<div class="project-action"><a href="https://github.com/yqsas/unity-focus-texture" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-3"><div class="category-title"><h2>Spine</h2><span>02 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Spine</span><span class="project-number">07</span></div><h3><a href="https://github.com/EsotericSoftware/spine-runtimes/commit/30916ddac2c07863682c8720af3e53fa456ec221" rel="noopener noreferrer">EsotericSoftware/spine-runtimes · 技术更新</a></h3>
+<p class="project-meta"><span class="sr-only">EsotericSoftware/spine-runtimes · </span><span class="project-kind">技术更新</span><span>12-19 01:18</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>提供 Spine 2D 骨骼动画在 Unity 环境中的运行时支持，包括动画状态管理、骨骼渲染与剪裁等功能。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在 Unity 中集成 Spine 2D 动画，实现角色骨骼动画的播放、状态切换与剪裁效果，支持通过 UI Toolkit 进行可视化编辑与调试。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>修复了手动 Update(deltaTime) 忽略传入 deltaTime 导致动画事件延迟的问题；修复了 UI Toolkit 中 SpineVisualElement 使用过时缩放与偏移的问题；修复了剪裁附件在槽位透明度为 0 时被忽略的问题；修复了 SkeletonGraphic 在构建时 Canvas 像素单位不一致的问题。</span></div>
+<div class="project-action"><a href="https://github.com/EsotericSoftware/spine-runtimes/commit/30916ddac2c07863682c8720af3e53fa456ec221" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Spine</span><span class="project-number">08</span></div><h3><a href="https://github.com/TsubasaKamiki/spine-character-animation" rel="noopener noreferrer">TsubasaKamiki/spine-character-animation</a></h3>
+<p class="project-meta"><span class="sr-only">TsubasaKamiki/spine-character-animation · </span><span class="project-kind">新项目</span><span>12-17 01:09</span><span>⭐ 5</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>基于自然语言描述生成 Spine 角色动画的技能。支持从已分层的 PSD 文件或现有 Spine JSON 建立骨骼、蒙皮权重，并生成包括眨眼、跟随等细节的动画。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>适用于 Spine 动画师，通过描述（如“挥手”、“点头”）快速生成动作，无需逐帧调整骨骼。支持从 PSD 导入图层建立骨骼，或使用示例骨架制作待机动画。需配合 Codex CLI 或 DeepSeek Harness 使用。</span></div>
+<div class="project-action"><a href="https://github.com/TsubasaKamiki/spine-character-animation" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-4"><div class="category-title"><h2>Skill</h2><span>02 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">09</span></div><h3><a href="https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/unity-pipeline/SKILL.md" rel="noopener noreferrer">Unity-Technologies/skills · unity-pipeline</a></h3>
+<p class="project-meta"><span class="sr-only">Unity-Technologies/skills · </span><span class="project-kind">Skill 动态</span><span>12-18 22:14</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>驱动正在运行的 Unity 编辑器或开发版 Player 进行编译、测试、C# 方法重载、进入播放模式及截图。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在自动化流水线中编译 Unity 项目、执行单元测试、实时修改代码并重载、在运行时调整时间缩放或检查状态。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>技能变更：发布 build-live-game、migrate-birp-to-urp 和 unity-pipeline 三个技能。</span></div>
+<div class="project-action"><a href="https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/unity-pipeline/SKILL.md" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">10</span></div><h3><a href="https://github.com/openai/plugins/blob/9d78bafbb51a658db3628f44e0c349c20d619a22/plugins/daybreak-red-team/skills/csr-prepare-campaign/SKILL.md" rel="noopener noreferrer">openai/plugins · csr-prepare-campaign</a></h3>
+<p class="project-meta"><span class="sr-only">openai/plugins · </span><span class="project-kind">Skill 动态</span><span>12-18 07:23</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>帮助用户设计授权的 Codex Security Red 评估方案，生成可移植的 Campaign Handoff 文件，包含规则、目标约束、凭证等，并处理本地或 HTTPS 目标。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>安全测试人员准备红队评估任务，需要生成包含执行规则和目标约束的 YAML 配置文件，以便在 Codex 环境中执行和检查。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>技能更新至 0.1.14 版本。</span></div>
+<div class="project-action"><a href="https://github.com/openai/plugins/blob/9d78bafbb51a658db3628f44e0c349c20d619a22/plugins/daybreak-red-team/skills/csr-prepare-campaign/SKILL.md" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<blockquote><p>数据提示：Skill：1 个候选用途资料无法核实，已跳过；Spine Unity 官方运行库（EsotericSoftware/spine-runtimes）：技术更新源仅检查最近 10 条提交，繁忙仓库覆盖可能不完整。；Codex 官方 Skill（openai/plugins）：每个 Skill 源最多读取 12 个技能文件，覆盖可能不完整。</p></blockquote>
+<p class="report-note">来源：GitHub。点击标题查看项目原文。<br>
+中文摘要依据项目说明和发布记录整理。</p>
+<p class="report-note"><a href="../index.html">查看历史日报</a></p>
+</section></article><nav class="date-nav" aria-label="日报日期导航"><a href="2026-12-18.html">← 上一期<time datetime="2026-12-18">2026-12-18</time></a><a href="../index.html">全部日报</a></nav><aside class="module-sources" aria-label="信息来源">项目信息来源：<a href="https://github.com/" rel="noopener noreferrer">GitHub</a>；中文说明为基于项目资料的自动整理，请以原文为准。</aside></main>
+<footer class="wrap">GitHub 技术早报<span>新项目与正式版本更新 · 按日归档</span></footer>
+</body>
+</html>
