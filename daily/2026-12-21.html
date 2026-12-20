@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>2026-12-21 · GitHub 技术早报</title>
+<meta name="description" content="每日 GitHub 新项目与正式版本更新，按日期浏览历史日报。">
+<link rel="stylesheet" href="../style.css?v=e1519935fe6d78a077cb1917e80841d33283de4de3a2561fae6e4f9b3309ac95">
+</head>
+<body>
+<header class="masthead wrap"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>GitHub 技术早报</a><a class="masthead-note" href="../index.html">每日资讯首页 ↗</a></header>
+<main class="wrap"><div class="portal-trail"><a href="../editions/2026-12-21.html">← 当日总览</a><time datetime="2026-12-21">2026-12-21</time><a href="../index.html#history">历史日期 ↗</a></div><nav class="portal-nav" aria-label="当日阅读栏目"><a href="../daily/2026-12-21.html" aria-current="page">GitHub 技术</a><a href="../ai-news/2026-12-21.html">AI 消息</a><a href="../news/2026-12-21.html">新闻精选</a><a href="../hotspots/2026-12-21.html">热点速览</a><a href="../steam/2026-12-21.html">Steam 游戏</a><a href="../tutorials/2026-12-21.html">教程精选</a></nav><nav class="github-tabs" aria-label="GitHub 阅读方式"><a href="../daily/2026-12-21.html" aria-current="page">每日技术</a><a href="../github-weekly/2026-12-21.html">每周榜单</a></nav><article class="issue"><header class="issue-header"><div><div class="eyebrow accent">DAILY DIGEST / 每日技术简报</div><h1>GitHub 技术早报</h1></div><div class="issue-date"><time datetime="2026-12-21">2026-12-21</time><span>8 个项目 · 3 个分类</span></div></header><nav class="category-nav" aria-label="本期分类"><span>本期目录</span><a href="#category-1">AI<span class="count">04</span></a><a href="#category-2">Spine<span class="count">02</span></a><a href="#category-3">Skill<span class="count">02</span></a></nav><p class="report-intro">实用新项目、版本与技术更新、Skill 动态。⭐ 为累计 star，不代表质量认证。</p>
+<section class="category-section" id="category-1"><div class="category-title"><h2>AI</h2><span>04 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">01</span></div><h3><a href="https://github.com/kea9997/QALT" rel="noopener noreferrer">kea9997/QALT</a></h3>
+<p class="project-meta"><span class="sr-only">kea9997/QALT · </span><span class="project-kind">新项目</span><span>12-15 19:06</span><span>⭐ 7</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>基于 CUDA 的本地 AI 推理引擎，支持 Mistral Nano 95B 等大模型，通过多 Token 预测和内存管理突破显存限制，实现长上下文推理。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在两块 RTX 3090 上运行 128K 或 256K 上下文的本地 AI 模型，通过兼容 OpenAI 的流式 API 调用工具，支持 Python、JSON 等多种格式输出。</span></div>
+<div class="project-action"><a href="https://github.com/kea9997/QALT" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">02</span></div><h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" rel="noopener noreferrer">ollama/ollama · v0.40.25</a></h3>
+<p class="project-meta"><span class="sr-only">ollama/ollama · </span><span class="project-kind">版本更新</span><span>12-19 17:09</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>本地运行和访问开源大模型，通过 REST API 或 CLI 与 Claude Code、Codex 等工具集成，实现隐私保护的开源模型推理。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在本地或云端部署 Llama.cpp 等后端模型，通过 curl、Python 或 JavaScript 调用 REST API 实现聊天、代码补全和 AI 助手功能；支持 headless Linux 环境，无需浏览器即可启动服务。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>发布说明不足，无法确认具体改动。</span></div>
+<div class="project-action"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">03</span></div><h3><a href="https://github.com/rustyardorg/rustyard" rel="noopener noreferrer">rustyardorg/rustyard</a></h3>
+<p class="project-meta"><span class="sr-only">rustyardorg/rustyard · </span><span class="project-kind">新项目</span><span>12-14 21:17</span><span>⭐ 888</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>提供 Rust 软件的在线应用商店和包管理器，帮助用户查找、安装和更新 Rust 编写的软件替代品。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在 Windows、macOS 或 Linux 系统上快速安装 Rust 版本的常用软件，如代码编辑器或文件管理工具。</span></div>
+<div class="project-action"><a href="https://github.com/rustyardorg/rustyard" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">04</span></div><h3><a href="https://github.com/xuliang2024/lowb" rel="noopener noreferrer">xuliang2024/lowb</a></h3>
+<p class="project-meta"><span class="sr-only">xuliang2024/lowb · </span><span class="project-kind">新项目</span><span>12-16 22:46</span><span>⭐ 847</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>聚合 1,400+ 卡网和 39,500+ 商品报价，提供 AI 订阅账号和 API 中转站的比价、库存监控及价格历史追踪。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>开发者或个人通过 CLI 或 AI Agent 查询 ChatGPT、Claude 等服务的最低价和历史走势，监控 API 中转站的可用率与延迟。</span></div>
+<div class="project-action"><a href="https://github.com/xuliang2024/lowb" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-2"><div class="category-title"><h2>Spine</h2><span>02 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Spine</span><span class="project-number">05</span></div><h3><a href="https://github.com/zaffre001/woora" rel="noopener noreferrer">zaffre001/woora</a></h3>
+<p class="project-meta"><span class="sr-only">zaffre001/woora · </span><span class="project-kind">新项目</span><span>12-17 09:43</span><span>⭐ 6</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为 Unity、Godot 和浏览器提供 2D 骨骼动画，允许 AI 代理通过文本指令或绘图交互自动为分层角色（如头发、服装）生成骨骼和动画。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>通过 Claude Code 或 Codex 等 AI 代理，利用 PSD/PNG 源文件快速生成角色骨骼动画，支持 Unity/Godot 导出、VTuber 模型制作及浏览器实时交互。</span></div>
+<div class="project-action"><a href="https://github.com/zaffre001/woora" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Spine</span><span class="project-number">06</span></div><h3><a href="https://github.com/varnholt/kinetik" rel="noopener noreferrer">varnholt/kinetik</a></h3>
+<p class="project-meta"><span class="sr-only">varnholt/kinetik · </span><span class="project-kind">新项目</span><span>12-18 04:10</span><span>⭐ 2</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>面向艺术家的 2D 骨骼动画工具，支持从绘图构建角色、通过 IK 和路径控制姿势、导出像素画及 Spine JSON，内置 AI 代理协作功能。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在编辑器中通过拖拽手脚进行 IK 姿态控制，使用路径和网格实现流畅变形，利用 AI 代理自动记录动作关键帧，导出游戏用的精灵图或 Spine 格式。</span></div>
+<div class="project-action"><a href="https://github.com/varnholt/kinetik" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-3"><div class="category-title"><h2>Skill</h2><span>02 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">07</span></div><h3><a href="https://github.com/Unity-Technologies/skills/blob/cff9fb23159638065805a5f9b96dc89674ad5536/skills/build-live-game/SKILL.md" rel="noopener noreferrer">Unity-Technologies/skills · build-live-game</a></h3>
+<p class="project-meta"><span class="sr-only">Unity-Technologies/skills · </span><span class="project-kind">Skill 动态</span><span>12-18 01:45</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>在 Unity 游戏项目中构建和管理后端服务，实现用户登录、服务器逻辑、进度保存和排行榜等功能。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>开发需要多人联机或云存档的 Unity 游戏，使用 UGS 的认证、云端代码、远程配置和排行榜服务。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>发布说明不足，无法确认具体改动。</span></div>
+<div class="project-action"><a href="https://github.com/Unity-Technologies/skills/blob/cff9fb23159638065805a5f9b96dc89674ad5536/skills/build-live-game/SKILL.md" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">08</span></div><h3><a href="https://github.com/openai/plugins/blob/9d78bafbb51a658db3628f44e0c349c20d619a22/plugins/daybreak-red-team/skills/csr-run-campaign/SKILL.md" rel="noopener noreferrer">openai/plugins · csr-run-campaign</a></h3>
+<p class="project-meta"><span class="sr-only">openai/plugins · </span><span class="project-kind">Skill 动态</span><span>12-18 07:23</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>用于在本地 Linux 或 SSH 主机上安装并运行独立的 Codex Security Red 可执行程序。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>执行独立的红队评估活动，需在非托管环境中部署安全评估工具。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>更新至 Codex Security Red 0.1.14 版本，以支持 API 密钥用户。</span></div>
+<div class="project-action"><a href="https://github.com/openai/plugins/blob/9d78bafbb51a658db3628f44e0c349c20d619a22/plugins/daybreak-red-team/skills/csr-run-campaign/SKILL.md" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<blockquote><p>数据提示：Skill：1 个候选用途资料无法核实，已跳过；Spine Unity 官方运行库（EsotericSoftware/spine-runtimes）：技术更新源仅检查最近 10 条提交，繁忙仓库覆盖可能不完整。；Codex 官方 Skill（openai/plugins）：每个 Skill 源最多读取 12 个技能文件，覆盖可能不完整。</p></blockquote>
+<p class="report-note">来源：GitHub。点击标题查看项目原文。<br>
+中文摘要依据项目说明和发布记录整理。</p>
+<p class="report-note"><a href="../index.html">查看历史日报</a></p>
+</section></article><nav class="date-nav" aria-label="日报日期导航"><a href="2026-12-20.html">← 上一期<time datetime="2026-12-20">2026-12-20</time></a><a href="../index.html">全部日报</a></nav><aside class="module-sources" aria-label="信息来源">项目信息来源：<a href="https://github.com/" rel="noopener noreferrer">GitHub</a>；中文说明为基于项目资料的自动整理，请以原文为准。</aside></main>
+<footer class="wrap">GitHub 技术早报<span>新项目与正式版本更新 · 按日归档</span></footer>
+</body>
+</html>
