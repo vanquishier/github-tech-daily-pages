@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>2026-12-30 · GitHub 技术早报</title>
+<meta name="description" content="每日 GitHub 新项目与正式版本更新，按日期浏览历史日报。">
+<link rel="stylesheet" href="../style.css?v=e1519935fe6d78a077cb1917e80841d33283de4de3a2561fae6e4f9b3309ac95">
+</head>
+<body>
+<header class="masthead wrap"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>GitHub 技术早报</a><a class="masthead-note" href="../index.html">每日资讯首页 ↗</a></header>
+<main class="wrap"><div class="portal-trail"><a href="../editions/2026-12-30.html">← 当日总览</a><time datetime="2026-12-30">2026-12-30</time><a href="../index.html#history">历史日期 ↗</a></div><nav class="portal-nav" aria-label="当日阅读栏目"><a href="../daily/2026-12-30.html" aria-current="page">GitHub 技术</a><a href="../ai-news/2026-12-30.html">AI 消息</a><a href="../news/2026-12-30.html">新闻精选</a><a href="../hotspots/2026-12-30.html">热点速览</a><a href="../steam/2026-12-30.html">Steam 游戏</a><a href="../tutorials/2026-12-30.html">教程精选</a></nav><nav class="github-tabs" aria-label="GitHub 阅读方式"><a href="../daily/2026-12-30.html" aria-current="page">每日技术</a><a href="../github-weekly/2026-12-28.html">每周榜单</a></nav><article class="issue"><header class="issue-header"><div><div class="eyebrow accent">DAILY DIGEST / 每日技术简报</div><h1>GitHub 技术早报</h1></div><div class="issue-date"><time datetime="2026-12-30">2026-12-30</time><span>10 个项目 · 3 个分类</span></div></header><nav class="category-nav" aria-label="本期分类"><span>本期目录</span><a href="#category-1">AI<span class="count">04</span></a><a href="#category-2">Unity<span class="count">04</span></a><a href="#category-3">Skill<span class="count">02</span></a></nav><p class="report-intro">实用新项目、版本与技术更新、Skill 动态。⭐ 为累计 star，不代表质量认证。</p>
+<section class="category-section" id="category-1"><div class="category-title"><h2>AI</h2><span>04 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">01</span></div><h3><a href="https://github.com/Keven-Crick/hardwire" rel="noopener noreferrer">Keven-Crick/hardwire</a></h3>
+<p class="project-meta"><span class="sr-only">Keven-Crick/hardwire · </span><span class="project-kind">新项目</span><span>12-29 13:40</span><span>⭐ 91</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为 ESP32、Arduino、Raspberry Pi Pico 和 STM32 等开发板提供本地 AI 工作台，通过自然语言指令规划硬件连接、编写固件并生成打印外壳。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>用户利用现有零件清单，让 AI 生成 3D 线路图、自动配置硬件参数、在虚拟环境中测试电路逻辑或烧录固件，最后生成 KiCad 原理图和可打印外壳。</span></div>
+<div class="project-action"><a href="https://github.com/Keven-Crick/hardwire" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">02</span></div><h3><a href="https://github.com/HFZL4444/agy-bili" rel="noopener noreferrer">HFZL4444/agy-bili</a></h3>
+<p class="project-meta"><span class="sr-only">HFZL4444/agy-bili · </span><span class="project-kind">新项目</span><span>12-27 08:37</span><span>⭐ 91</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为 Google Antigravity、Claude Code 和 Codex 提供纯只读的 Bilibili 视频解析 MCP 服务，解决登录限制和视频 token 消耗问题。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>AI 代理直接获取 Bilibili 字幕、AI 总结、评论区雷达和关键帧，支持持久登录、自动刷新、多P课程解析和批量导出 Obsidian 笔记。</span></div>
+<div class="project-action"><a href="https://github.com/HFZL4444/agy-bili" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">03</span></div><h3><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8" rel="noopener noreferrer">langchain-ai/langchain · langchain-core==1.9.8</a></h3>
+<p class="project-meta"><span class="sr-only">langchain-ai/langchain · </span><span class="project-kind">版本更新</span><span>12-29 10:04</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>构建LLM驱动应用的Agent开发平台，通过链式组合组件简化AI应用开发，支持模型切换、数据接入和未来技术演进适配。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>开发基于大语言模型的智能代理应用，需要连接多种模型、向量存储或工具，或使用Deep Agents和LangGraph进行复杂任务规划与子代理编排。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>发布说明不足，无法确认具体改动。</span></div>
+<div class="project-action"><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">AI</span><span class="project-number">04</span></div><h3><a href="https://github.com/andrew-babo/gflow4ai" rel="noopener noreferrer">andrew-babo/gflow4ai</a></h3>
+<p class="project-meta"><span class="sr-only">andrew-babo/gflow4ai · </span><span class="project-kind">新项目</span><span>12-29 17:47</span><span>⭐ 2,063</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为 Claude、ChatGPT 等代理提供连接 Google Flow 的桌面工作室，通过 MCP/REST 接口让 AI 自动生成图片和视频。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>独立开发者或 AI 助手集成 Google Flow 的图像视频生成能力，构建自动化内容创作工作流，需 Windows 10/11 环境及 Google 账号。</span></div>
+<div class="project-action"><a href="https://github.com/andrew-babo/gflow4ai" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-2"><div class="category-title"><h2>Unity</h2><span>04 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">05</span></div><h3><a href="https://github.com/PavlikHTP/PavXNetwork" rel="noopener noreferrer">PavlikHTP/PavXNetwork</a></h3>
+<p class="project-meta"><span class="sr-only">PavlikHTP/PavXNetwork · </span><span class="project-kind">新项目</span><span>12-27 17:11</span><span>⭐ 8</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为 Unity 编辑器提供实时多人协作编辑场景功能，支持多人同时编辑地形、预制体和工作区，无需额外软件。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>团队在 Unity 编辑器内实时共享场景、地形绘制和预制体修改，支持多人编辑不同场景并同步，以及通过聊天和语音进行协作。</span></div>
+<div class="project-action"><a href="https://github.com/PavlikHTP/PavXNetwork" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">06</span></div><h3><a href="https://github.com/TimBuckrue/TubeKit" rel="noopener noreferrer">TimBuckrue/TubeKit</a></h3>
+<p class="project-meta"><span class="sr-only">TimBuckrue/TubeKit · </span><span class="project-kind">新项目</span><span>12-19 03:54</span><span>⭐ 3</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为RETUBED游戏提供Unity编辑器下的模组开发库，支持零代码或C#方式制作物品、武器、关卡等内容，降低模组创作门槛。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在RETUBED 0.3.0或更高版本中开发模组，需在Unity 6000.3.3f1编辑器中进行场景编辑和资产管线处理，或直接编写C#代码生成枪械、载具或关卡场景。</span></div>
+<div class="project-action"><a href="https://github.com/TimBuckrue/TubeKit" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">07</span></div><h3><a href="https://github.com/lindaw1985/unity-pro-2023-3" rel="noopener noreferrer">lindaw1985/unity-pro-2023-3</a></h3>
+<p class="project-meta"><span class="sr-only">lindaw1985/unity-pro-2023-3 · </span><span class="project-kind">新项目</span><span>12-27 08:42</span><span>⭐ 58</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>Windows平台实时3D开发引擎，提供场景编辑、物理光照工具和跨平台构建支持，专注于游戏与仿真开发工作流。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>在Windows 10/11上开发训练仿真应用或工业可视化项目，使用场景装配、物理调试、地址化资源管理和Prefab模式进行高效开发，并生成签名的客户端应用。</span></div>
+<div class="project-action"><a href="https://github.com/lindaw1985/unity-pro-2023-3" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Unity</span><span class="project-number">08</span></div><h3><a href="https://github.com/Michellemehta2005/unity-personal-2026" rel="noopener noreferrer">Michellemehta2005/unity-personal-2026</a></h3>
+<p class="project-meta"><span class="sr-only">Michellemehta2005/unity-personal-2026 · </span><span class="project-kind">新项目</span><span>12-27 08:44</span><span>⭐ 56</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>为个人开发者提供 Unity Personal 2026 引擎的安装与配置指南，涵盖 2D/3D 开发工作流及发布流程。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>独立开发者搭建游戏开发环境、管理项目资产、使用内置渲染管线及版本控制工具，需 Windows 10/11 操作系统。</span></div>
+<div class="project-action"><a href="https://github.com/Michellemehta2005/unity-personal-2026" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+</section>
+<section class="category-section" id="category-3"><div class="category-title"><h2>Skill</h2><span>02 个项目</span></div>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">09</span></div><h3><a href="https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/defense-factory/skills/verify-fix/SKILL.md" rel="noopener noreferrer">openai/plugins · verify-fix</a></h3>
+<p class="project-meta"><span class="sr-only">openai/plugins · </span><span class="project-kind">Skill 动态</span><span>12-23 05:11</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>仅用于验证安全补丁是否有效修复特定漏洞，不自动执行或用于常规代码审查。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>用户明确请求验证时，通过本地 MCP 服务器检查代码库中的安全缺陷是否已闭合，确认修复状态（如 fixed 或 still_vulnerable）。</span></div>
+<div class="summary-field"><strong>本次更新<span class="sr-only">：</span></strong><span>技能变更：更新 Daybreak API 以支持 API-key 用户使用 Codex Security 0.16.0。</span></div>
+<div class="project-action"><a href="https://github.com/openai/plugins/blob/7c2121373f1000ac735b246de91e5301d6f8a565/plugins/defense-factory/skills/verify-fix/SKILL.md" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="project-card"><div class="project-topline"><span class="project-category">Skill</span><span class="project-number">10</span></div><h3><a href="https://github.com/codesiddhant/3d-animator-lite" rel="noopener noreferrer">codesiddhant/3d-animator-lite · 3d-animator-lite</a></h3>
+<p class="project-meta"><span class="sr-only">codesiddhant/3d-animator-lite · </span><span class="project-kind">新项目</span><span>12-25 15:47</span><span>⭐ 176</span></p>
+<div class="summary-field"><strong>做什么<span class="sr-only">：</span></strong><span>基于Three.js和Shader的代码生成动画工具，通过编写单个JavaScript文件生成6-10秒的电影级3D循环动画，无需3D模型或视频素材。</span></div>
+<div class="summary-field"><strong>适合用来<span class="sr-only">：</span></strong><span>需要快速生成电影感3D镜头或无缝循环动画时，根据描述编写shot.js文件，引擎会自动渲染天空、水面、运动模糊和电影曲线效果，输出1920x1080@30fps的序列帧。</span></div>
+<div class="project-action"><a href="https://github.com/codesiddhant/3d-animator-lite" rel="noopener noreferrer">在 GitHub 查看 <span aria-hidden="true">↗</span></a></div>
+</article>
+<blockquote><p>数据提示：AI：1 个候选用途资料无法核实，已跳过；Skill：1 个候选用途资料无法核实，已跳过；Codex 官方 Skill（openai/plugins）：每个 Skill 源最多读取 12 个技能文件，覆盖可能不完整。</p></blockquote>
+<p class="report-note">来源：GitHub。点击标题查看项目原文。<br>
+中文摘要依据项目说明和发布记录整理。</p>
+<p class="report-note"><a href="../index.html">查看历史日报</a></p>
+</section></article><nav class="date-nav" aria-label="日报日期导航"><a href="2026-12-29.html">← 上一期<time datetime="2026-12-29">2026-12-29</time></a><a href="../index.html">全部日报</a></nav><aside class="module-sources" aria-label="信息来源">项目信息来源：<a href="https://github.com/" rel="noopener noreferrer">GitHub</a>；中文说明为基于项目资料的自动整理，请以原文为准。</aside></main>
+<footer class="wrap">GitHub 技术早报<span>新项目与正式版本更新 · 按日归档</span></footer>
+</body>
+</html>
